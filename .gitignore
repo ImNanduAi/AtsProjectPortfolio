@@ -1,0 +1,7 @@
+node_modules
+.next
+.vercel
+.env*
+# prepared automatically by scripts/build-content.mjs
+public/projects
+lib/projects.generated.json

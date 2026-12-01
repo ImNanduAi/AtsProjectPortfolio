@@ -1,0 +1,14 @@
+{
+  "name": "Project name",
+  "headline": "One line that sums the project up",
+  "client": "Client name",
+  "category": "Category",
+  "delivered": "March 2025",
+  "new": false,
+  "details": "First paragraph.\n\nSecond paragraph (leave a blank line between paragraphs).",
+  "features": [
+    { "title": "Feature one", "description": "Short description" },
+    { "title": "Feature two", "description": "Short description" }
+  ],
+  "videoLinks": ["https://www.youtube.com/watch?v=XXXXXXXXXXX"]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "smart-bot",
+  "order": 1,
+  "title": "Smart Bot",
+  "subtitle": "AI-Powered Machine Intelligence Chatbot",
+  "tagline": "Ask. Analyze. Act. — Turn machine data into instant charts, reports, and smarter decisions.",
+  "category": "Industrial IoT & Conversational AI",
+  "summary": "An intelligent, chat-based machine monitoring and reporting solution that converts raw factory machine data into clear charts, insights, and actionable reports via natural language, WhatsApp, email, and downloadable PDFs.",
+  "targetAudience": [
+    "Manufacturing Plants",
+    "Production Supervisors",
+    "Maintenance Teams",
+    "Factory Managers",
+    "Operations Leaders"
+  ],
+  "samplePrompts": [
+    "Show today’s idle machines.",
+    "Give production output for the last shift.",
+    "Display lot-wise production in a table.",
+    "Which machines need attention?",
+    "Send today’s machine report on WhatsApp.",
+    "Download the machine configuration PDF."
+  ],
+  "reportOptions": [
+    "Daily production summary",
+    "Idle machine report",
+    "Shift-wise performance report",
+    "Lot-wise production table",
+    "Machine downtime and utilization report",
+    "Machine recommendation report",
+    "Custom date range reports"
+  ],
+  "benefits": [
+    "Faster access to machines and production information",
+    "Reduced manual reporting effort",
+    "Improved visibility of idle time and downtime",
+    "Better production tracking through lot-wise tables",
+    "Timely alerts and machine suggestions",
+    "Easy report sharing through WhatsApp and email",
+    "Secure, downloadable PDF documentation",
+    "Simple chat-based experience for shop floor and management teams"
+  ],
+  "media": {
+    "coverImage": "images/01-cover.jpg",
+    "images": [
+      "images/01-cover.jpg"
+    ],
+    "videos": [
+      "videos/demo.mp4"
+    ],
+    "brochure": "brochure.pdf"
+  }
+}

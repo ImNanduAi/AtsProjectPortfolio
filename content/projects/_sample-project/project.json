@@ -1,0 +1,15 @@
+{
+  "name": "Sample Project",
+  "headline": "Delete this folder when you add your own projects",
+  "client": "Sample Client",
+  "category": "Demo",
+  "delivered": "March 2025",
+  "new": true,
+  "details": "This is a sample so you can see how a project looks.\n\nLeave a blank line between paragraphs. If you prefer, put long text in a file called details.md in this folder instead.",
+  "features": [
+    { "title": "Easy to add", "description": "Each project is one folder with a project.json file and its photos." },
+    { "title": "Fast", "description": "Photos are resized automatically when the site is built." },
+    { "title": "Brochure", "description": "Any PDF in the folder becomes the downloadable brochure." }
+  ],
+  "videoLinks": []
+}
