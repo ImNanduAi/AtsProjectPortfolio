@@ -1,0 +1,30 @@
+{
+  "id": "provider-support",
+  "order": 5,
+  "title": "Provider Support",
+  "subtitle": "Empowering Healthcare Providers with Intelligent Documentation & AI-Powered Tools",
+  "tagline": "A smarter way to support healthcare providers.",
+  "category": "Healthcare AI & Clinical Documentation",
+  "company": "AatralAI Tech Solutions",
+  "summary": "An AI-powered healthcare platform designed to simplify clinical documentation and streamline provider workflows, offering intelligent tools to transcribe audio, generate SOAP notes, summarize information, and extract key clinical details.",
+  "keyFeatures": [
+    "SOAP Note Creator (SOAPGen) — Convert audio into structured SOAP notes",
+    "iScripts — Manage script-related workflows",
+    "Summary Generator (SumGen) — Get concise summaries",
+    "Intelligent Extraction (iExtract) — Extract key clinical information",
+    "Help & Support — Get assistance and guidance"
+  ],
+  "benefits": [
+    "Reduce manual documentation",
+    "Improve productivity",
+    "Streamline workflows",
+    "Enhance patient care"
+  ],
+  "media": {
+    "coverImage": "images/01-cover.jpg",
+    "images": [
+      "images/01-cover.jpg"
+    ],
+    "brochure": "brochure.pdf"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "agri-product",
+  "order": 4,
+  "title": "Agri Product",
+  "subtitle": "Empowering Agriculture, Enriching Tomorrow",
+  "tagline": "Empowering Agriculture, Enriching Tomorrow",
+  "category": "Agriculture & Supply Chain",
+  "company": "AatralAI Tech Solutions",
+  "summary": "An agriculture-focused platform designed to manage and promote agricultural products, helping farmers, businesses, and consumers connect with quality produce and reliable sources.",
+  "keyFeatures": [
+    "Product Management — Add and manage agricultural products",
+    "Detailed Information — Share product details including category, headline and delivery info",
+    "Category Classification — Organize products by category and segment",
+    "User-Friendly Interface — Easy and intuitive data entry and browsing"
+  ],
+  "benefits": [
+    "Supports farmers and agriculture businesses",
+    "Helps promote local and organic products",
+    "Enhances visibility and market reach"
+  ],
+  "media": {
+    "coverImage": "images/01-cover.jpg",
+    "images": [
+      "images/01-cover.jpg"
+    ],
+    "brochure": "brochure.pdf"
+  }
+}

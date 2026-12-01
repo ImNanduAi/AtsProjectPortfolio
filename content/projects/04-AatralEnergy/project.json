@@ -1,0 +1,29 @@
+{
+  "id": "aatral-energy",
+  "order": 3,
+  "title": "Aatral Energy",
+  "subtitle": "Energy for a Sustainable Tomorrow",
+  "tagline": "Energy for a Sustainable Tomorrow",
+  "category": "Energy & Sustainability Management",
+  "company": "AatralAI Tech Solutions",
+  "summary": "A digital platform designed to support energy management and project tracking, helping organizations manage energy-related projects, track progress, and streamline information in a structured and efficient manner.",
+  "keyFeatures": [
+    "Energy Project Management — Manage energy projects efficiently",
+    "Detailed Information Capture — Record project details and progress",
+    "Progress Tracking — Track project status and delivery",
+    "User-Friendly Interface — Simple and intuitive experience",
+    "Sustainable Energy Focus — Support green and clean energy initiatives"
+  ],
+  "benefits": [
+    "Improves project management efficiency",
+    "Enhances data organization and visibility",
+    "Supports sustainable energy goals"
+  ],
+  "media": {
+    "coverImage": "images/01-cover.jpg",
+    "images": [
+      "images/01-cover.jpg"
+    ],
+    "brochure": "brochure.pdf"
+  }
+}
