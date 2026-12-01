@@ -1,0 +1,55 @@
+{
+  "id": "clear",
+  "order": 2,
+  "title": "CleAR",
+  "subtitle": "Intelligent AR Workflow & Revenue Performance Management",
+  "tagline": "Connecting AR Operations, Revenue Insights, and Team Accountability.",
+  "category": "Healthcare Revenue Cycle Management (RCM)",
+  "company": "AatralAI Tech Solutions",
+  "summary": "An Accounts Receivable (AR) workflow management platform for healthcare Revenue Cycle Management teams that unifies claim allocation, follow-up, IVR calling, financial KPI monitoring, interactive broadcasting, quality audits, and operational reporting.",
+  "keyCapabilities": [
+    "AR Workflow Management (claim upload, rule and manual allocation, work orders, notes templates, archival)",
+    "IVR Calling Integration within AR follow-up workflows",
+    "Dedicated KPI Dashboard (revenue cycle metrics, business mix, and outstanding receivables)",
+    "Interactive Broadcasting & Notifications linking KPI chart insights to analyst follow-up",
+    "Quality Management & Audit Workflow (initial/super audits, error classification, rework, rebuttals)",
+    "Operational Reporting & Productivity Monitoring across agents, queues, and auditors",
+    "Administration & Configuration across users, roles, clients, accounts, and masters"
+  ],
+  "kpiMetrics": [
+    "First-Pass Resolution Rate",
+    "Encounters without Claims",
+    "Collections per Visit",
+    "Average Claim Submission Lag",
+    "Gross Collection Rate (GCR)",
+    "AR Days",
+    "Patient Visits",
+    "Claims for the Month",
+    "Average Claim Value",
+    "Payment Velocity",
+    "CPT Mix & Insurance Mix",
+    "Visit Comparison",
+    "Outstanding Receivables Analysis & MGMA Benchmark Comparisons"
+  ],
+  "reports": [
+    "Archival",
+    "Agent Productivity",
+    "Hourly Report",
+    "Audit Report",
+    "Agent Productivity Scores",
+    "Agent Performance",
+    "WorkOrder Queue",
+    "Agent Quality",
+    "Auditor Performance",
+    "Dialer Report",
+    "KPI Closed Messages Report"
+  ],
+  "media": {
+    "coverImage": "images/01-cover.jpg",
+    "images": [
+      "images/01-cover.jpg",
+      "images/02-kpi-dashboard.jpg",
+      "images/03-broadcast-workflow.jpg"
+    ]
+  }
+}
