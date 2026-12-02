@@ -1,55 +1,17 @@
 {
-  "id": "clear",
-  "order": 2,
-  "title": "CleAR",
-  "subtitle": "Intelligent AR Workflow & Revenue Performance Management",
-  "tagline": "Connecting AR Operations, Revenue Insights, and Team Accountability.",
-  "category": "Healthcare Revenue Cycle Management (RCM)",
-  "company": "AatralAI Tech Solutions",
-  "summary": "An Accounts Receivable (AR) workflow management platform for healthcare Revenue Cycle Management teams that unifies claim allocation, follow-up, IVR calling, financial KPI monitoring, interactive broadcasting, quality audits, and operational reporting.",
-  "keyCapabilities": [
-    "AR Workflow Management (claim upload, rule and manual allocation, work orders, notes templates, archival)",
-    "IVR Calling Integration within AR follow-up workflows",
-    "Dedicated KPI Dashboard (revenue cycle metrics, business mix, and outstanding receivables)",
-    "Interactive Broadcasting & Notifications linking KPI chart insights to analyst follow-up",
-    "Quality Management & Audit Workflow (initial/super audits, error classification, rework, rebuttals)",
-    "Operational Reporting & Productivity Monitoring across agents, queues, and auditors",
-    "Administration & Configuration across users, roles, clients, accounts, and masters"
+  "name": "CleAR",
+  "headline": "Connecting AR operations, revenue insights and team accountability.",
+  "client": "AatralAI Tech Solutions",
+  "category": "Healthcare Revenue Cycle Management",
+  "details": "CleAR is an Accounts Receivable workflow platform for healthcare RCM teams. It brings claim allocation, follow-up, IVR calling, quality audits and reporting into one application.\n\nA dedicated KPI dashboard tracks revenue performance, and management can raise a query straight from any chart. The analyst replies, and the query is closed with a clear trail.",
+  "features": [
+    { "title": "AR Workflow", "description": "Upload, allocate (rule or manual) and track claims through work orders, notes templates and archival." },
+    { "title": "IVR Calling", "description": "Make calls from the workflow page, right next to the claim being worked." },
+    { "title": "KPI Dashboard", "description": "AR days, GCR, payment velocity, first-pass resolution, collections per visit and outstanding receivables with MGMA comparison." },
+    { "title": "Interactive Broadcasting", "description": "Raise a query from any KPI chart. The analyst is notified, replies, and the query is closed with a full trail." },
+    { "title": "Quality & Audit", "description": "Initial and super audits, error classification, rework and a rebuttal workflow." },
+    { "title": "Reports", "description": "Agent productivity, hourly production, work-order queue, auditor performance, dialer and archival reports." },
+    { "title": "Administration", "description": "Role-based access, plus client, account and master configuration such as queues, denial codes and templates." }
   ],
-  "kpiMetrics": [
-    "First-Pass Resolution Rate",
-    "Encounters without Claims",
-    "Collections per Visit",
-    "Average Claim Submission Lag",
-    "Gross Collection Rate (GCR)",
-    "AR Days",
-    "Patient Visits",
-    "Claims for the Month",
-    "Average Claim Value",
-    "Payment Velocity",
-    "CPT Mix & Insurance Mix",
-    "Visit Comparison",
-    "Outstanding Receivables Analysis & MGMA Benchmark Comparisons"
-  ],
-  "reports": [
-    "Archival",
-    "Agent Productivity",
-    "Hourly Report",
-    "Audit Report",
-    "Agent Productivity Scores",
-    "Agent Performance",
-    "WorkOrder Queue",
-    "Agent Quality",
-    "Auditor Performance",
-    "Dialer Report",
-    "KPI Closed Messages Report"
-  ],
-  "media": {
-    "coverImage": "images/01-cover.jpg",
-    "images": [
-      "images/01-cover.jpg",
-      "images/02-kpi-dashboard.jpg",
-      "images/03-broadcast-workflow.jpg"
-    ]
-  }
+  "videoLinks": []
 }
