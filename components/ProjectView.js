@@ -3,7 +3,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import Pic from './Pic';
 import { thumbUrl, mediaUrl, downloadUrl } from '@/lib/media-url';
-import { counts, embedUrl, paragraphs } from '@/lib/format';
+import { counts, embedUrl } from '@/lib/format';
+import MarkdownBody from './MarkdownBody';
 
 const thumb = thumbUrl;
 const big = mediaUrl;
@@ -200,7 +201,6 @@ export default function ProjectView({ project: p, company, origin, closing, onRe
 
   const m = imgs[view.cur];
   const lv = view.leaving && imgs[view.leaving.idx];
-  const paras = paragraphs(p.details);
   const words = p.name.split(/\s+/);
   const year = p.delivered || new Date(p.created_at).getFullYear();
   const feats = p.features || [];
@@ -331,7 +331,7 @@ export default function ProjectView({ project: p, company, origin, closing, onRe
           )}
 
           <div className="po-desc">
-            {paras.length ? paras.map((t, i) => <p className="rev" style={{ '--i': 8 + i }} key={i}>{t}</p>) : <p className="rev dim" style={{ '--i': 8 }}>No details added yet.</p>}
+            <MarkdownBody text={p.details} start={8} />
           </div>
 
           {feats.length > 0 && (
