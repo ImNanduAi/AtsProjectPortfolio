@@ -1,53 +1,36 @@
 {
-  "id": "smart-bot",
-  "order": 1,
-  "title": "Smart Bot",
-  "subtitle": "AI-Powered Machine Intelligence Chatbot",
-  "tagline": "Ask. Analyze. Act. — Turn machine data into instant charts, reports, and smarter decisions.",
+  "name": "Smart Bot",
+  "headline": "Ask. Analyze. Act. — Turn machine data into instant charts, reports, and smarter decisions.",
+  "client": "AatralAI Tech Solutions",
   "category": "Industrial IoT & Conversational AI",
-  "summary": "An intelligent, chat-based machine monitoring and reporting solution that converts raw factory machine data into clear charts, insights, and actionable reports via natural language, WhatsApp, email, and downloadable PDFs.",
-  "targetAudience": [
-    "Manufacturing Plants",
-    "Production Supervisors",
-    "Maintenance Teams",
-    "Factory Managers",
-    "Operations Leaders"
+  "details": "Smart Bot is an AI-powered machine intelligence chatbot for manufacturing plants, production supervisors, maintenance teams and operations leaders. It converts raw factory machine data into instant charts, insights and actionable reports via natural language.\n\nTeams can ask about idle machines, shift output, lot-wise production and machine health, then share or export results through WhatsApp, email and downloadable PDFs.",
+  "features": [
+    {
+      "title": "Conversational Machine Queries",
+      "description": "Ask natural-language questions such as today's idle machines, last-shift production output or which machines need attention."
+    },
+    {
+      "title": "Instant Charts & Lot Tables",
+      "description": "Turn raw machine and utilization metrics into clear visual charts and structured lot-wise production tables."
+    },
+    {
+      "title": "Automated & Custom Reports",
+      "description": "Generate daily summaries, idle and downtime reports, shift performance, machine recommendations and custom date-range reports."
+    },
+    {
+      "title": "Downtime & Attention Alerts",
+      "description": "Spot idle time, utilization drops and machines requiring maintenance or operational action early."
+    },
+    {
+      "title": "Multi-Channel Sharing & PDFs",
+      "description": "Send machine reports via WhatsApp or email and download configuration or summary PDFs on demand."
+    },
+    {
+      "title": "Shop-Floor to Leadership Access",
+      "description": "Deliver fast machine and production visibility across shop-floor supervisors, maintenance crews and plant managers."
+    }
   ],
-  "samplePrompts": [
-    "Show today’s idle machines.",
-    "Give production output for the last shift.",
-    "Display lot-wise production in a table.",
-    "Which machines need attention?",
-    "Send today’s machine report on WhatsApp.",
-    "Download the machine configuration PDF."
-  ],
-  "reportOptions": [
-    "Daily production summary",
-    "Idle machine report",
-    "Shift-wise performance report",
-    "Lot-wise production table",
-    "Machine downtime and utilization report",
-    "Machine recommendation report",
-    "Custom date range reports"
-  ],
-  "benefits": [
-    "Faster access to machines and production information",
-    "Reduced manual reporting effort",
-    "Improved visibility of idle time and downtime",
-    "Better production tracking through lot-wise tables",
-    "Timely alerts and machine suggestions",
-    "Easy report sharing through WhatsApp and email",
-    "Secure, downloadable PDF documentation",
-    "Simple chat-based experience for shop floor and management teams"
-  ],
-  "media": {
-    "coverImage": "images/01-cover.jpg",
-    "images": [
-      "images/01-cover.jpg"
-    ],
-    "videos": [
-      "videos/demo.mp4"
-    ],
-    "brochure": "brochure.pdf"
-  }
+  "videoLinks": [
+    "videos/demo.mp4"
+  ]
 }
