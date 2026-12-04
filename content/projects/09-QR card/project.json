@@ -1,0 +1,34 @@
+{
+  "id": "qrcard",
+  "name": "QR Card",
+  "tagline": "Instant Personal & Professional Digital Visiting Card via QR Code",
+  "category": "Productivity & Networking",
+  "status": "Production",
+  "version": "1.8.2",
+  "description": "A sleek, eco-friendly digital business card generator that encodes vCard contact details, social links, and portfolio URLs into dynamic, customizable QR codes for one-scan contact saving without requiring an app on the receiver's device.",
+  "features": [
+    "Dynamic vCard 3.0 / 4.0 QR code generation",
+    "One-tap save directly to iOS and Android Contacts",
+    "Custom branded QR styling with logo embedding",
+    "Offline QR wallet widget & Apple/Google Wallet pass export",
+    "Scan analytics and link click tracking"
+  ],
+  "tech_stack": [
+    "Flutter",
+    "TypeScript",
+    "Next.js",
+    "Firebase",
+    "Cloudflare Workers",
+    "Tailwind CSS"
+  ],
+  "platform": [
+    "iOS",
+    "Android",
+    "Web"
+  ],
+  "image": "qrcard-showcase.png",
+  "links": {
+    "live_demo": "https://qrcard.example.com",
+    "repository": "https://github.com/example/qrcard"
+  }
+}

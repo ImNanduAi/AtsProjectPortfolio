@@ -1,0 +1,33 @@
+{
+  "id": "veda-app",
+  "name": "Veda App",
+  "tagline": "Holistic Ayurveda, Mindfulness & Daily Wellness Companion",
+  "category": "Health, Wellness & Lifestyle",
+  "status": "Beta",
+  "version": "1.2.0",
+  "description": "A personalized wellness and mindfulness application blending traditional Ayurvedic principles with modern habit tracking, guided meditation, Dosha assessments, and curated seasonal nutrition routines.",
+  "features": [
+    "Interactive Ayurvedic Dosha (Vata, Pitta, Kapha) assessment",
+    "Personalized morning & evening Dinacharya ritual planner",
+    "Guided audio meditation, Pranayama breathwork & sleep soundscapes",
+    "Seasonal herbal recipes and holistic nutrition library",
+    "Daily wellness score and streak analytics"
+  ],
+  "tech_stack": [
+    "React Native",
+    "Python",
+    "FastAPI",
+    "MongoDB",
+    "AWS S3",
+    "GraphQL"
+  ],
+  "platform": [
+    "iOS",
+    "Android"
+  ],
+  "image": "veda-app-showcase.png",
+  "links": {
+    "live_demo": "https://vedaapp.example.com",
+    "repository": "https://github.com/example/veda-app"
+  }
+}
